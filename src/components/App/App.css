@@ -1,60 +1,70 @@
 .App {
-    text-align: center;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    color: white;
-    /*padding-right: 100px;*/
-    /*padding-left: 100px;*/
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+}
+
+@media (max-width: 420px) {
+    .App {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
 }
 
 .App-header {
-    background-color: #282c34;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(5px + 2vmin);
-    color: white;
-}
-
-.App-h1 {
-    padding-bottom: 15px;
-}
-
-.App-button {
-    background-color: #00b2c9;
-    color: white;
     text-align: center;
-    padding: 15px 32px;
-    text-decoration: none;
-    display: inline-block;
-    font-size: xx-large;
-    margin: 30px;
-    border: solid #00b2c9;
+    padding: 16px 0 24px;
 }
 
-@media (min-width: 576px) {
-    .App-h1 {
-        font-size: 45px;
-    }
+.App-title {
+    margin: 0;
+    font-size: clamp(1.9rem, 7vw, 3.25rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
 }
 
-@media (min-width: 768px) {
-    .App-h1 {
-        font-size: 65px;
-    }
-    /*.App-button {*/
-    /*    margin: 15px;*/
-    /*}*/
+.App-subtitle {
+    margin: 10px 0 0;
+    color: var(--muted);
+    font-size: clamp(1rem, 2.5vw, 1.15rem);
 }
 
-@media (min-width: 992px) {
-    .App-h1 {
-        font-size: 100px;
-    }
-    /*.App-button {*/
-    /*    margin: 30px;*/
-    /*}*/
+.App-card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius);
+    padding: clamp(16px, 4vw, 32px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 
-.App-button-container {
-    padding: 40px;
+/* Segmented control: one row, the buttons share the width equally. */
+.App-types {
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+    margin-bottom: clamp(16px, 4vw, 28px);
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 12px;
+}
+
+.App-type {
+    flex: 1;
+    min-height: 44px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: var(--muted);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.App-type:hover {
+    color: var(--text);
+}
+
+.App-type-active,
+.App-type-active:hover {
+    background: var(--accent);
+    color: #04161a;
 }

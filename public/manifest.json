@@ -1,8 +1,8 @@
 {
-  "short_name": "Uuid Generator",
-  "name": "Uuid Generato Web App",
+  "short_name": "UUID Generator",
+  "name": "UUID Generator Web App",
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#0e1118",
+  "background_color": "#0e1118"
 }

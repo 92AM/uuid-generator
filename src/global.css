@@ -1,24 +1,90 @@
+:root {
+    --bg-top: #1b2030;
+    --bg-bottom: #0e1118;
+    --card: #1d2230;
+    --card-border: #2c3347;
+    --text: #f2f5fa;
+    --muted: #a3adc2;
+    --accent: #00b2c9;
+    --accent-strong: #1fd0e6;
+    --danger: #ff8a8a;
+    --radius: 14px;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
 body {
-    background-color: #282c34;
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--sans);
+    color: var(--text);
+    background: var(--bg-bottom) linear-gradient(160deg, var(--bg-top), var(--bg-bottom)) fixed;
+    -webkit-font-smoothing: antialiased;
 }
 
-.Copy-button {
-    background-color: #00b2c9;
-    color: white;
-    text-align: center;
-    display: inline-flex;
-    padding: 26px 45px;
-    font-size: xx-large;
-    border: 3px solid #00b2c9;
-    justify-content: center;
-    min-width: 210px;
-    width: 0;
-    height: 93px;
-    margin-top: 60px;
+button,
+select,
+input {
+    font: inherit;
 }
 
-@media (min-width: 871px) {
-    .Copy-button {
-        margin-top: 0;
+:focus-visible {
+    outline: 3px solid var(--accent-strong);
+    outline-offset: 2px;
+}
+
+.Button {
+    min-height: 48px; /* comfortable touch target */
+    padding: 0 16px;
+    white-space: nowrap;
+    border-radius: 10px;
+    border: 2px solid var(--accent);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s, transform 0.05s;
+}
+
+.Button:active:not(:disabled) {
+    transform: translateY(1px);
+}
+
+.Button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.Button-primary {
+    background: var(--accent);
+    color: #04161a;
+}
+
+.Button-primary:hover:not(:disabled) {
+    background: var(--accent-strong);
+    border-color: var(--accent-strong);
+}
+
+.Button-secondary {
+    background: transparent;
+    color: var(--accent-strong);
+}
+
+.Button-secondary:hover {
+    background: rgba(0, 178, 201, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
     }
 }
