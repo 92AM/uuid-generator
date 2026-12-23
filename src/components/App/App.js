@@ -1,6 +1,7 @@
 import React, {useState} from "react";
 import './App.css';
 import {Uuid} from '../Uuid/Uuid'
+import {Footer} from '../Footer/Footer'
 import {UUID_NIL, UUID_V1, UUID_V4} from "../../utility/UuidConstants";
 
 const TYPES = [
@@ -34,6 +35,8 @@ const App = () => {
                 </div>
                 <Uuid uuidType={selected}/>
             </main>
+
+            <Footer/>
         </div>
     );
 };

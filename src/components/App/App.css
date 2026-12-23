@@ -1,8 +1,13 @@
 .App {
     max-width: 720px;
     margin: 0 auto;
-    padding: 24px 16px 48px;
+    padding: 24px 16px 32px;
+    /* Column layout so the footer sits at the bottom on tall screens. */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
+
 
 @media (max-width: 420px) {
     .App {
@@ -33,6 +38,7 @@
     background: var(--card);
     border: 1px solid var(--card-border);
     border-radius: var(--radius);
+    margin-bottom: 40px;
     padding: clamp(16px, 4vw, 32px);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }

@@ -31,4 +31,17 @@ describe('App', () => {
 
         expect(screen.getByLabelText(/uppercase/i)).toBeChecked();
     });
+
+    it('shows a footer with credits and links', () => {
+        render(<App/>);
+        const footer = screen.getByRole('contentinfo');
+
+        expect(footer).toHaveTextContent(/made with/i);
+        expect(footer).toHaveTextContent(/arka mitra/i);
+        expect(footer).toHaveTextContent(/© 2026/);
+        expect(screen.getByRole('link', {name: 'Website'})).toHaveAttribute('href', 'https://www.arkamitra.com');
+        const source = screen.getByRole('link', {name: 'Source on GitHub'});
+        expect(source).toHaveAttribute('href', 'https://github.com/92AM/uuid-generator');
+        expect(source).toHaveAttribute('rel', expect.stringContaining('noopener'));
+    });
 });

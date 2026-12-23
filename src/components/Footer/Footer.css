@@ -1,0 +1,75 @@
+.Footer {
+    margin-top: auto; /* sticks to the bottom of the page on tall screens */
+    padding-top: 24px;
+    border-top: 1px solid var(--card-border);
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.Footer a {
+    color: var(--accent-strong);
+    text-decoration: none;
+}
+
+.Footer a:hover {
+    text-decoration: underline;
+}
+
+.Footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.Footer-brand {
+    flex: 1 1 260px;
+}
+
+.Footer-logo {
+    color: var(--text);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.Footer-brand p {
+    margin: 6px 0 0;
+    line-height: 1.5;
+}
+
+.Footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 0 0 auto;
+}
+
+.Footer-links a {
+    display: block;
+    min-width: 160px;
+    padding: 10px 14px;
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.Footer-links a:hover {
+    background: rgba(0, 178, 201, 0.12);
+    text-decoration: none;
+}
+
+.Footer-credit {
+    margin: 24px 0 0;
+    text-align: center;
+}
+
+.Footer-heart {
+    color: #ff6b81;
+}
+
+@media (max-width: 520px) {
+    .Footer-links {
+        flex: 1 1 100%;
+    }
+}
